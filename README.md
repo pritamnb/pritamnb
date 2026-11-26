@@ -32,6 +32,7 @@
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**card-txn-platform**](https://github.com/pritamnb/card-txn-platform) | Event-driven card transaction and fraud alert platform: reactive API with idempotent DynamoDB writes, a Redis spend cache and SNS → SQS fan-out to a Java Lambda fraud check, with dead-letter queues. Full AWS stack in CDK, Testcontainers tests, [system design](https://github.com/pritamnb/card-txn-platform#architecture) | Java 21, Spring WebFlux, DynamoDB, Redis, SNS/SQS, Lambda, AWS CDK |
 | [**hybrid-search**](https://github.com/pritamnb/hybrid-search) | Hybrid search API: vector (semantic) + keyword search over magazine content, merged with Reciprocal Rank Fusion | TypeScript, Express, PostgreSQL + pgvector, Ollama embeddings, Docker |
 | [**agent-huddle**](https://github.com/pritamnb/agent-huddle) | Always-on-top macOS widget that shows every running Claude Code, Codex and Cursor session, lets you approve prompts and answer questions, and jumps to the right window ([download](https://github.com/pritamnb/agent-huddle/releases/latest)) | Swift, SwiftUI, Python, Claude Code hooks |
 | [**wdlocks-frontend**](https://github.com/pritamnb/wdlocks-frontend) | Headless storefront for a UK locksmith supplies shop: Next.js frontend on a live WooCommerce backend, with a proxied basket and handoff to the existing checkout ([live demo](https://wdlocks-frontend.vercel.app)) | Next.js 16, React 19, TypeScript, Tailwind CSS, WooCommerce Store API, Vercel |
